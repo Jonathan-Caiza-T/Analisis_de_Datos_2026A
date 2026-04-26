@@ -1,0 +1,24 @@
+TOP 20 PALABRAS MÁS FRECUENTES EN DRACULA
+
+the: 7915
+and: 5907
+to: 4664
+of: 3632
+he: 2580
+in: 2511
+that: 2488
+it: 2175
+was: 1881
+as: 1591
+we: 1552
+for: 1538
+is: 1505
+his: 1472
+me: 1457
+you: 1413
+not: 1401
+with: 1287
+my: 1263
+all: 1169
+
+Tiempo total de proceso: 155.74276614189148 segundos
